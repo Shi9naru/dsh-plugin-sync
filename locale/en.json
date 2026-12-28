@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin sync",
+    "description": "Selectively syncs installed plugins and shared plugin settings through a private Git repository. Open Settings, then Plugin sync, to connect an HTTPS repository with a token scoped to that repository. Choose exact plugins and individual settings fields, preview the changes, upload them, and restore them on another computer. Only public npm versions and Git plugins pinned to a full commit can be portable. Tokens, credentials, local paths, sessions, build-script approvals, and DSH version exemptions remain on each computer. The sync tool itself is installed and updated separately from its public repository."
+  }
+}
